@@ -1,0 +1,23 @@
+# Ignore Node.js dependencies (if using npm for tools)
+node_modules/
+
+# Ignore build/dist output (if using build tools)
+dist/
+build/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore VS Code settings folder
+.vscode/
+
+# Ignore log files
+*.log
+
+# Ignore temporary files
+*.tmp
+*.temp
+
+# Ignore environment/config files (if any)
+.env
